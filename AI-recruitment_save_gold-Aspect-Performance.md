@@ -1,0 +1,66 @@
+This page lists the scenarios that have been tested against the new recruitment_save_gold AI aspect, enabled by default by Wesnoth 1.11.7. Included are the results for each scenario and, where applicable, the action taken to correct any issues that cropped up during testing.
+
+Only the items in bold have been tested.
+
+E1
+* E1S1
+* E1S2
+* E1S3
+* **E1S4** - Changed gold and AI recruitment patterns
+    * Commit a345e44feeb9fb955b87446148fb7288f201373a
+    * Commit 53819614970c8b949e751ea61c7192e7cd540c03
+* **E1S5** - No changes needed, difficulty unchanged
+* **E1S6.1, E1S6.2** - N/A
+* **E1S7** - Made it so recruitment_save_gold is disabled the undead guards on their first turn
+    * Commit 700b88bea6956e959c470a94bdc8daa153041675
+* **E1S7x* - N/A
+* **E1S8** - No changes needed, difficulty slightly increased
+* **E1S9.1, E1S9.2, E1S9.3** - N/A
+* **E1S10** - No changes needed, difficulty unchanged
+* **E1S11.1** - No changes needed, difficulty probably slightly increased, AI seems more competent
+* **E1S11.2** - **Changes pending, passage jamming issue observed**
+* **E1S12** - No changes needed, difficulty unchanged
+* **E1S13** - N/A
+
+E2
+* **E2S0** - N/A
+* **E2S1** - Disabled aspect for side 2 as it makes it dumber, kept for side 3 as it makes it more competent
+    * Commit 7d97a4f23a7722d3994ad06d8cb2cf6a292327c6
+* **E2S2** - Disabled aspect for the bandits as they seem overcompetent with it
+    * Commit 954b781761baf1cd8e5a00a36fb99d6e5b048fc4
+* **E2S3.1** - N/A
+* **E2S3.2** - N/A
+* **E2S4** - Kept aspect for all AI players as it seems to make them play more according to the intended design
+* E2S5
+* E2S5x - N/A
+* E2S6
+* E2S7
+* E2S8
+* E2S9
+* E2S10
+* E2S11
+* E2S12 - N/A
+
+E3
+* **E3S0** - N/A
+* E3S1
+* E3S2
+* E3S3
+* E3S4.1
+* E3S4.2 - N/A
+* E3S5
+* E3S6 - N/A
+* E3S7A.1F1
+* E3S7A.1F2
+* E3S7A.2 - N/A
+* E3S7B
+* E3S8A - N/A
+* E3S8B
+* E3S8C
+* E3S8D
+* E3S9 - N/A
+* ???? - N/A
+* E3S10
+* E3S11 - N/A
+* E3S12 - N/A
+* E3S13 - N/A
