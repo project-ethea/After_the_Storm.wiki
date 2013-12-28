@@ -13,7 +13,7 @@ E1
 * **E1S6.1, E1S6.2** - N/A
 * **E1S7** - Made it so recruitment_save_gold is disabled the undead guards on their first turn
     * Commit 700b88bea6956e959c470a94bdc8daa153041675
-* **E1S7x* - N/A
+* **E1S7x** - N/A
 * **E1S8** - No changes needed, difficulty slightly increased
 * **E1S9.1, E1S9.2, E1S9.3** - N/A
 * **E1S10** - No changes needed, difficulty unchanged
