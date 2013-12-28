@@ -2,7 +2,7 @@ This page lists the scenarios that have been tested against the new recruitment_
 
 Only the items in bold have been tested.
 
-E1
+### E1
 * E1S1
 * E1S2
 * E1S3
@@ -22,7 +22,7 @@ E1
 * **E1S12** - No changes needed, difficulty unchanged
 * **E1S13** - N/A
 
-E2
+### E2
 * **E2S0** - N/A
 * **E2S1** - Disabled aspect for side 2 as it makes it dumber, kept for side 3 as it makes it more competent
     * Commit 7d97a4f23a7722d3994ad06d8cb2cf6a292327c6
@@ -41,7 +41,7 @@ E2
 * E2S11
 * E2S12 - N/A
 
-E3
+### E3
 * **E3S0** - N/A
 * E3S1
 * E3S2
@@ -59,7 +59,7 @@ E3
 * E3S8C
 * E3S8D
 * E3S9 - N/A
-* ???? - N/A
+*      - N/A
 * E3S10
 * E3S11 - N/A
 * E3S12 - N/A
