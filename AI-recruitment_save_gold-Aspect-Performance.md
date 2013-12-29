@@ -31,7 +31,7 @@ Only the items in bold have been tested.
 * **E2S3.1** - N/A
 * **E2S3.2** - N/A
 * **E2S4** - Kept aspect for all AI players as it seems to make them play more according to the intended design
-* E2S5
+* **E2S5** - **Difficulty appears to have decreased with the aspect enabled, decision pending**
 * E2S5x - N/A
 * E2S6
 * E2S7
