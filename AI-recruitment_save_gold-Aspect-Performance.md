@@ -1,6 +1,6 @@
 This page lists the scenarios that have been tested against the new recruitment_save_gold AI aspect, enabled by default by Wesnoth 1.11.7. Included are the results for each scenario and, where applicable, the action taken to correct any issues that cropped up during testing.
 
-Only the items in bold have been tested.
+Only the items in **bold** have been tested.
 
 ### E1
 * E1S1
@@ -32,7 +32,7 @@ Only the items in bold have been tested.
 * **E2S3.2** - N/A
 * **E2S4** - Kept aspect for all AI players as it seems to make them play more according to the intended design
 * **E2S5** - **Difficulty appears to have decreased with the aspect enabled, decision pending**
-* E2S5x - N/A
+* **E2S5x** - N/A
 * **E2S6** - No changes needed, difficulty appears to have marginally increased
 * **E2S7** - No changes needed, difficulty unchanged
 * **E2S8** - Difficulty seems inconsistent between two runs (increased/decreased) with a similar set of units for the human player, disabled aspect for some AI sides
