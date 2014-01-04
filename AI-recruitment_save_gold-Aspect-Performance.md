@@ -34,11 +34,11 @@ Only the items in bold have been tested.
 * **E2S5** - **Difficulty appears to have decreased with the aspect enabled, decision pending**
 * E2S5x - N/A
 * **E2S6** - No changes needed, difficulty appears to have marginally increased
-* E2S7
-* E2S8
-* E2S9
-* E2S10
-* E2S11
+* **E2S7** - No changes needed, difficulty unchanged
+* **E2S8** - Difficulty seems inconsistent between two runs (increased/decreased) with a similar set of units for the human player, disabled aspect for some AI sides
+* **E2S9** - No changes needed, difficulty unchanged
+* **E2S10** - No changes needed, difficulty changed over time during a single playthrough, scenario is slated for a major reorganization anyway
+* **E2S11** - No changes needed, difficulty unchanged
 * E2S12 - N/A
 
 ### E3
