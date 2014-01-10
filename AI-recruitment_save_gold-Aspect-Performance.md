@@ -43,8 +43,8 @@ Only the items in **bold** have been tested.
 
 ### E3
 * **E3S0** - N/A
-* E3S1
-* E3S2
+* **E3S1** - The scenario is very difficult by design, not sure if the difficulty actually changed
+* **E3S2** - The scenario is very difficult by design, not sure if the difficulty actually changed; increased initial gold for side 2 in any case, **decision pending**
 * E3S3
 * E3S4.1
 * E3S4.2 - N/A
