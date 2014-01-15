@@ -53,7 +53,7 @@ Only the items in **bold** have been tested.
 * **E3S7A.1F1** - Difficulty seems unchanged
 * **E3S7A.1F2** - **Recruiting AIs are completely dysfunctional**, scenario became easier because AIs won't recruit unless the user reloads a save (???)
 * E3S7A.2 - N/A
-* E3S7B
+* **E3S7B** - **SE and E yellow sides are completely dysfunctional and pretty much sit idle doing nothing**, reloading doesn't help. Difficulty goes down significantly after turn 10, but this might be for the best. Considering reducing difficulty in a more deterministic fashion without using the recruitment_save_gold aspect.
 * E3S8A - N/A
 * E3S8B
 * E3S8C
