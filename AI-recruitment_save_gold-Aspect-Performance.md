@@ -51,7 +51,7 @@ Only the items in **bold** have been tested.
 * **E3S5** - An AI side behaved as though grouping=defense was set for it (it wasn't!); scenario seems generally easier (a good thing in this case)
 * E3S6 - N/A
 * **E3S7A.1F1** - Difficulty seems unchanged
-* **E3S7A.1F2** - **Recruiting AIs are completely dysfunctional**, scenario became easier because AIs won't recruit unless the user reloads a save (???)
+* **E3S7A.1F2** - **Recruiting AIs are completely dysfunctional**, scenario became easier because AIs won't recruit unless the user reloads a save (???). Otherwise they seem to start recruiting only when directly confronted by the player (i.e. the player reveals the enemy leader through shroud) (???).
 * E3S7A.2 - N/A
 * **E3S7B** - **SE and E yellow sides are completely dysfunctional and pretty much sit idle doing nothing**, reloading doesn't help. Difficulty goes down significantly after turn 10, but this might be for the best. Considering reducing difficulty in a more deterministic fashion without using the recruitment_save_gold aspect.
 * E3S8A - N/A
