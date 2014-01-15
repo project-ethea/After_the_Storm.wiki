@@ -45,13 +45,13 @@ Only the items in **bold** have been tested.
 * **E3S0** - N/A
 * **E3S1** - The scenario is very difficult by design, not sure if the difficulty actually changed
 * **E3S2** - The scenario is very difficult by design, not sure if the difficulty actually changed; increased initial gold for side 2 in any case, **decision pending**
-* E3S3
-* E3S4.1
+* **E3S3** - Difficulty seems unchanged.
+* **E3S4.1** - The scenario is very difficult by design, seems to have become marginally easier
 * E3S4.2 - N/A
-* E3S5
+* **E3S5** - An AI side behaved as though grouping=defense was set for it (it wasn't!); scenario seems generally easier (a good thing in this case)
 * E3S6 - N/A
-* E3S7A.1F1
-* E3S7A.1F2
+* **E3S7A.1F1** - Difficulty seems unchanged
+* **E3S7A.1F2** - **Recruiting AIs are completely dysfunctional**, scenario became easier because AIs won't recruit unless the user reloads a save (???)
 * E3S7A.2 - N/A
 * E3S7B
 * E3S8A - N/A
