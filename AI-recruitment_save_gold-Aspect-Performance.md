@@ -18,7 +18,7 @@ Only the items in **bold** have been tested.
 * **E1S9.1, E1S9.2, E1S9.3** - N/A
 * **E1S10** - No changes needed, difficulty unchanged
 * **E1S11.1** - No changes needed, difficulty probably slightly increased, AI seems more competent
-* **E1S11.2** - **Changes pending, passage jamming issue observed**
+* **E1S11.2** - No changes needed, difficulty unchanged
 * **E1S12** - No changes needed, difficulty unchanged
 * **E1S13** - N/A
 
@@ -55,12 +55,12 @@ Only the items in **bold** have been tested.
 * E3S7A.2 - N/A
 * **E3S7B** - **SE and E yellow sides are completely dysfunctional and pretty much sit idle doing nothing**, reloading doesn't help. Difficulty goes down significantly after turn 10, but this might be for the best. Considering reducing difficulty in a more deterministic fashion without using the recruitment_save_gold aspect.
 * E3S8A - N/A
-* E3S8B
-* E3S8C
-* E3S8D
+* **E3S8B** - Difficulty seems unchanged
+* **E3S8C** - The recruiting AI became incompetent, disabled aspect
+* **E3S8D** - Difficulty seems unchanged, and the AI doesn't seem able to save much gold anyway
 * E3S9 - N/A
 *      - N/A
-* E3S10
+* **E3S10** - Difficulty seems unchanged
 * E3S11 - N/A
 * E3S12 - N/A
 * E3S13 - N/A
