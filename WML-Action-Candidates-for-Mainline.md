@@ -1,0 +1,6 @@
+- [ ] [hidden_unit] → [unit] hidden=<boolean>
+- [ ] [animate_attack] → extend [harm_unit] to allow simultaneous attacker+defender animations
+- [ ] [remove_sound_source] supporting comma-delimited id list
+- [ ] (MAYBE) optimized versions of mainline action macros ([quake], [fade_in], [fade_to_black])
+- [ ] (MAYBE) [transient_message]
+- [ ] (MAYBE) [show_image] (see also mainline [bug #10519](https://gna.org/bugs/index.php?10519))
