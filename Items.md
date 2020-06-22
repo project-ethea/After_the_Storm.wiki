@@ -4,29 +4,114 @@
 
 ### Obsidian Battle Axe
 
+> This hefty axe has been imbued with a powerful protective magic that increases the wielder’s resistances to arcane, fire, and impact damage by 30%. Using it in combat also increases all melee attack damage by 2.
+
+**Location:** (11, 5)
+
+**Permanent:** yes
+
+**Eligible units:** Skeleton, Deathblade, Revenant, Draug
+
+**Effects:**
+* Resistances: arcane +30%, impact +30%, fire +30%
+* Attacks: melee damage +2, relabeled to "obsidian battle axe"
+
 ## E1S5 - Bay of Tirigaz
 
 ### Shipwreck Loot
 
+**Location:** (14, 16), (1, 23), (4, 29), (18, 23)
+
+**Permanent:** yes
+
+**Eligible units:** Any
+
+**Effects:**
+* Gold: +170, +25, +2, +50 (random locations)
+
 ## E1S7 - The Search for the Past
 
-### Vial of Fire
+### Vial of Fire Essence
+
+> The fiery substance contained in this vial increases this unit’s melee damage by 1 and allows them to deal *fire* damage. Its power only lasts until the end of the scenario.
+
+**Location:** (29, 7)
+
+**Permanent:** no
+
+**Eligible units:** Elvish Wayfarer,Orcish Warrior,Orcish Warlord,Quenoth Archer,Quenoth Marksman,Skeleton,Deathblade,Revenant,Draug
+
+**Effects:**
+* Attacks: melee damage +1, type set to fire
 
 ### Shadow Blink Spell
 
-## E2S4 - Shifting Allegiance
+> "I don’t feel any different, but... I guess I need to figure out exactly how this power works, now."
+
+**Location:** (31, 48)
+
+**Permanent:** yes
+
+**Eligible units:** Elynia
+
+**Effects:**
+* Story progression
+
+## E2S4 - Shifting Allegiances
 
 ### Amber Ward
+
+> This amulet increases the wearer’s resistance to physical damage (*blade*, *impact* and *pierce*) by 15% and decreases their *arcane* resistance by 10%.
+
+**Location:** (41, 23)
+
+**Permanent:** yes
+
+**Eligible units:** Any except not living, bats, faeries, Elynia, Anya, Zynara
+
+**Effects:**
+* Resistances: arcane -10%, blade +15%, impact +15%, pierce +15%
 
 ## E2S11 - A Final Confrontation
 
 ### Darkness Flight Spell
 
+> Elynia is now able to fly over chasms.
+
+**Location:** N/A
+
+**Permanent:** no
+
+**Eligible units:** Elynia
+
+**Effects:**
+* Movement costs: unwalkable = 1
+
 ## E3S3 - Amidst the Ruins of Glamdrol
 
 ### Obsidian Battle Axe
 
+**Location:** (35, 24)
+
+**Permanent:** yes
+
+**See E1S4.**
+
 ### Potion of Bloodlust
+
+> This potion provides this unit with a damage increase of **1** and the *berserk* special for its melee attacks. Additionally, the unit receives a health increase of **15%**, and its resistances are altered.
+
+**Location:** (42, 21)
+
+**Permanent:** yes
+
+**Eligible units:** Any except Ghost, Wraith, Spectre, Nightgaunt, Walking Corpse, Soulless, Elvish Shaman, Elvish Druid, Elvish Shyde, Necromancer, Lich, Dark Sorcerer, Dark Adept, bats, faeries, Elynia, Anya
+
+**Effects:**
+* Traits: bloodlust - unit is able to rest-heal 2 HP per turn regardless of whether it performed any actions
+* Hitpoints: +15%
+* Resistances: arcane -20%, blade +10%, impact +10%, pierce +10%, cold +5%, fire +5%
+* Attacks: melee damage +1, berserk weapon special added
 
 ## E3S4.1 - Outpost of Hell
 
