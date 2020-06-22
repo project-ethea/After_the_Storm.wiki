@@ -95,7 +95,7 @@
 
 **Permanent:** yes
 
-**See E1S4.**
+**[See E1S4 for information on this item.](#obsidian-battle-axe)**
 
 ### Potion of Bloodlust
 
@@ -117,11 +117,62 @@
 
 ### Ring of Quicksilver
 
+> This ring grants its bearer swifter movement (**1** extra movement point) and increased defense (by **5%**) on all terrains.
+
+**Location:** (46, 19)
+
+**Permanent:** yes
+
+**Eligible units:** Any except not living, bats, Elynia, Anya
+
+**Effects:**
+* Movement points: +1
+* Defense: all terrains +5% (except unwalkable and impassable)
+
 ## E3S5 - Pass of Sorrows
+
+### Empty Vial
+
+> It’s empty.
+
+**Location:** (26, 18), (30, 24), (24, 31), (30, 40), (8, 24), (15, 33), (14, 36)
+
+**Permanent:** no
+
+**Eligible units:** Any
+
+**Effects:**
+* None
 
 ### Vial of Shardia's Tears
 
+> This vial contains a purer form of fire essence that seemingly lasts forever. The damage dealt by the unit in melee combat is increased by **1** and its type is set to *fire*. The unit’s fire resistance is increased by **10%** and its cold resistance decreased by **5%**.
+
+**Location:** (28, 38)
+
+**Permanent:** yes
+
+**Eligible units:** Skeleton, Deathblade, Revenant, Draug, Elvish Fighter, Elvish Captain, Elvish Marshal, Elvish Hero, Elvish Champion, Footpad, Outlaw, Fugitive, Thug, Bandit, Highwayman
+
+**Effects:**
+* Resistances: fire +10%, cold -5%
+* Attacks: melee damage +1, type set to fire
+
 ### Staff of Akhlys
+
+> This ornate staff of unknown origin gives off a sickly aura that even cave creatures avoid. The wielder’s **arcane** resistance is decreased by **10%** and her melee attack and arcane magic inflict the **poison** effect on targets.
+> It is a good thing that undead wielders are immune to the staff’s aura.
+
+**Location:** Algessel's death location
+
+**Permanent:** yes
+
+**Eligible units:** Irylean
+
+**Effects:**
+* Hitpoints: -1 to current only, poison status on
+* Resistances: arcane -10%
+* Attacks: melee poison weapon special added, relabeled to "staff of akhlys"; ranged arcane poison weapon special added
 
 ## E3S7A - Dark Fire
 
