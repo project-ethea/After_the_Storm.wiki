@@ -46,7 +46,7 @@
 
 ### Shadow Blink Spell
 
-> "I don’t feel any different, but... I guess I need to figure out exactly how this power works, now."
+> As Elynia approached the crystal’s surface with her hand, the glyph disintegrated into fine golden dust, covering her for a few moments...
 
 **Location:** (31, 48)
 
@@ -71,6 +71,21 @@
 
 **Effects:**
 * Resistances: arcane -10%, blade +15%, impact +15%, pierce +15%
+
+## E2S5 - The Eastern Front
+
+### Bow of Krysvelen
+
+> Within this legendary bow lies a powerful elemental magic able to slow down targets. Rather disappointingly, it does nothing to increase the damage dealt by the unit. Its power is only active on offense.
+
+**Location:** (34, 24)
+
+**Permanent:** yes
+
+**Eligible units:** Skeleton Archer, Bone Shooter, Banebow, Poacher, Trapper, Huntsman, Ranger
+
+**Effects:**
+* Attacks: ranged slow weapon special added (offense only)
 
 ## E2S11 - A Final Confrontation
 
@@ -161,6 +176,7 @@
 ### Staff of Akhlys
 
 > This ornate staff of unknown origin gives off a sickly aura that even cave creatures avoid. The wielder’s **arcane** resistance is decreased by **10%** and her melee attack and arcane magic inflict the **poison** effect on targets.
+>
 > It is a good thing that undead wielders are immune to the staff’s aura.
 
 **Location:** Algessel's death location
@@ -178,22 +194,114 @@
 
 ### Potion of Magnificent Taste
 
+> The potion’s stupendous and reinvigorating taste heals the unit by <b>1</b> HP.
+
+**Location:** Part 1 Floor 1 (18, 21), (8, 17), (33, 10), (47, 30)
+
+**Permanent:** no
+
+**Eligible units:** Any
+
+**Effects:**
+* Hitpoints: +1 to current only
+
 ### Legendary Sword
+
+> This sword, forgotten by time, once belonged to a legendary hero who presumably died in a glorious and dignified fashion like real heroes are wont to do. Unfortunately, since then it has rusted beyond use, and as the unit picks it up it snaps in half. The sword is now only marginally better than a small rock in combat — not that Elynia has any units that are trained in sword-fighting anyway.
+
+**Location:** Part 1 Floor 1 (40, 34)
+
+**Permanent:** no
+
+**Eligible units:** Any
+
+**Effects:**
+* None
 
 ### Small Axe
 
+> The unit wielding this weapon may use it for long range combat to inflict some considerable blade damage.
+
+**Location:** Part 1 Floor 1 (7, 16)
+
+**Permanent:** yes
+
+**Eligible units:** Demon Grunt, Demon Warrior
+
+**Effects:**
+* Attacks: ranged attack added - throwing axe, 10-2 blade
+
 ### Poison Jar
 
+> The unit employing this foul-smelling death catalyst can poison living opponents by dealing damage with its melee attacks.
+
+**Location:** Part 1 Floor 1 (16, 21)
+
+**Permanent:** yes
+
+**Eligible units:** Demon, Demon Zephyr, Demon Grunt, Demon Warrior, Saurian Augur, Saurian Oracle, Saurian Soothsayer, Saurian Skirmisher, Saurian Ambusher, Saurian Flanker
+
+**Effects:**
+* Attacks: melee poison weapon special added
+
 ### Ancient Barrier Spell
+
+> This spell allows the unit to open any barriers that were originally sealed with the same spell.
+
+**Location:** Part 1 Floor 2 (29, 9)
+
+**Permanent:** yes
+
+**Eligible units:** Elynia
+
+**Effects:**
+* Story progression
 
 ## E3S8A - Interim
 
 ### Argan's Missing Journal Pages
 
+> You take the book. A few loose pages slide onto the floor, and you pick them up.
+>
+> Of course. These are the pages you took from Argan’s journal some time after he became irreversibly incoherent.
+
+**Location:** Floor 1 (9, 33)
+
+**Permanent:** yes
+
+**Eligible units:** Elyssa
+
+**Effects:**
+* Scenario E3S13 unlocked
+
 ## E3S8C - Breakdown
 
 ### Potion of Dreadful Taste
 
+> Yuck!
+
+**Location:** (40, 24)
+
+**Permanent:** no
+
+**Eligible units:** Any
+
+**Effects:**
+* None
+
 ## E3S12 - Destiny — Part 3
 
 ### Language Spell
+
+> This glyph seems different from the rest. It seems to encode some kind of spell instead of a message.
+>
+> You wonder what would happen if you try it out.
+
+**Location:** (31, 43)
+
+**Permanent:** yes
+
+**Eligible units:** Anya
+
+**Effects:**
+* Unlocks glyphs at (27, 41) and (29, 42) 
