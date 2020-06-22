@@ -20,6 +20,8 @@
 
 ### Shipwreck Loot
 
+> Two pieces of gold? Damn, this must be a joke!
+
 **Location:** (14, 16), (1, 23), (4, 29), (18, 23)
 
 **Permanent:** yes
