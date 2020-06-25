@@ -46,7 +46,7 @@
 **Effects:**
 * Attacks: melee damage +1, type set to fire
 
-### Shadow Blink Spell
+### Shadow Teleport Spell
 
 > As Elynia approached the crystal’s surface with her hand, the glyph disintegrated into fine golden dust, covering her for a few moments...
 
@@ -145,6 +145,21 @@
 **Effects:**
 * Movement points: +1
 * Defense: all terrains +5% (except unwalkable and impassable)
+
+### Siege Charge
+
+> You silently consider the possibility of rushing into the battlefield carrying this heavy barrel of explosives all by yourself. You wonder whether your comrades would regard your action as heroic or foolish.
+
+**Location:** (5, 3), (8, 2), (5, 6), (14, 4), (13, 1), (53, 4), (51, 7), (57, 10), (60, 6); Easy and Normal difficulty: (37, 33), (13, 27); Easy difficulty only: (36, 33), (13, 28)
+
+**Permanent:** no
+
+**Droppable:** yes
+
+**Eligible units:** Skeleton, Skeleton Archer, Revenant, Draug, Deathblade, Bone Shooter, Banebow, Aragwaith Scout, Aragwaith Lancer, Aragwaith Silver Shield, Elvish Scout, Elvish Rider, Elvish Outrider, Aragwaith Eagle Rider, Aragwaith Eagle Master, Wolf Rider, Goblin Knight, Goblin Pillager, Direwolf Rider; any elves, humans, orcs, Aragwathi, or faeries except Elynia, Anya, Durvan, Irylean, General Bardyl, Kyara, Horo
+
+**Effects:**
+* Abilities: demolition
 
 ## E3S5 - Pass of Sorrows
 
