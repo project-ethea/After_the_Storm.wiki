@@ -122,7 +122,7 @@
 
 **Permanent:** yes
 
-**Eligible units:** Any except Ghost, Wraith, Spectre, Nightgaunt, Walking Corpse, Soulless, Elvish Shaman, Elvish Druid, Elvish Shyde, Necromancer, Lich, Dark Sorcerer, Dark Adept, bats, faeries, Elynia, Anya
+**Eligible units:** Any except Ghost, Wraith, Spectre, Shadow, Nightgaunt, Walking Corpse, Soulless, Elvish Shaman, Elvish Druid, Elvish Shyde, Necromancer, Lich, Dark Sorcerer, Dark Adept, bats, faeries, Elynia, Anya
 
 **Effects:**
 * Traits: bloodlust - unit is able to rest-heal 2 HP per turn regardless of whether it performed any actions
