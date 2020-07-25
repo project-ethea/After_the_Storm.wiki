@@ -31,6 +31,22 @@
 **Effects:**
 * Gold: +170, +25, +2, +50 (random locations)
 
+### Shimmering Fountain
+
+> The Naiad’s spell blesses anyone who takes a swim in the water of this fountain with newfound vim and courage.
+
+**Location:** (29, 5)
+
+**Permanent:** yes
+
+**Eligible units:** Faeries (except Elynia)
+
+**Effects:**
+* Traits: fearless
+* Hitpoints: +25%
+* Resistances: blade +10%, fire +10%, cold +10%, impact +10%, pierce +10%
+* Story progression
+
 ## E1S7 - The Search for the Past
 
 ### Vial of Fire Essence
@@ -88,6 +104,21 @@
 
 **Effects:**
 * Attacks: ranged slow weapon special added (offense only)
+
+## E2S10 - The Betrayal
+
+### Mermaid's Pendant
+
+> This beautiful pendant made from an iridescent conch shines all the colors of the rainbow under the light cast on the altar.
+
+**Location:** (61, 15)
+
+**Permanent:** yes
+
+**Eligible units:** Anya
+
+**Effects:**
+* Story progression
 
 ## E2S11 - A Final Confrontation
 
@@ -273,6 +304,25 @@
 
 **Effects:**
 * Story progression
+
+## E3S7B - Dark Sea
+
+### The Naiad's Note
+
+> Into the fountain of courage.
+>
+> Down the river of fear.
+>
+> A light in the darkness she patiently awaits.
+
+**Location:** (29, 13)
+
+**Permanent:** yes
+
+**Eligible units:** Any
+
+**Effects:**
+* None
 
 ## E3S8A - Interim
 
